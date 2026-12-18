@@ -16,19 +16,6 @@
   <a href="mailto:Itsveyramail@gmail.com"><img src="assets/link-email.svg" alt="Email Veyra" width="81"></a>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>At the keyboard</strong><br>
-      Software, AI, robotics, and game development.
-    </td>
-    <td width="50%" valign="top">
-      <strong>In the margins</strong><br>
-      Creative writing, filmmaking, and Minecraft cinematics.
-    </td>
-  </tr>
-</table>
-
 <p align="center">
   <img src="assets/veyra-divider.svg" alt="" width="320">
 </p>
