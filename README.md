@@ -75,5 +75,9 @@
 </table>
 
 <p align="center">
+  <img src="assets/pixel-art/botanical-divider.png" alt="" width="336">
+</p>
+
+<p align="center">
   <img src="assets/pixel-art/veyra-footer.webp" alt="A pixel-art bunny naps beside a stack of books, a mug, and a Minecraft Creeper under a crescent moon." width="100%">
 </p>
