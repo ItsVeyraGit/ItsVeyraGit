@@ -1,14 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" role="img" aria-label="Decocraft Depth Fix">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f1df"/><stop offset="1" stop-color="#e8edcf"/></linearGradient>
-  </defs>
-  <rect width="600" height="220" rx="18" fill="url(#bg)"/>
-  <g fill="#b9c59a" opacity=".9"><rect x="52" y="54" width="42" height="42" rx="7"/><rect x="94" y="54" width="42" height="42" rx="7"/><rect x="73" y="96" width="42" height="42" rx="7"/><rect x="115" y="96" width="42" height="42" rx="7"/></g>
-  <g fill="#9b876f"><rect x="52" y="54" width="42" height="42" rx="7" fill="#c8d7a7"/><rect x="94" y="54" width="42" height="42" rx="7" fill="#dfe6c7"/><rect x="73" y="96" width="42" height="42" rx="7" fill="#dfc0b2"/><rect x="115" y="96" width="42" height="42" rx="7" fill="#b9c59a"/></g>
-  <g fill="#fffaf0"><rect x="61" y="63" width="24" height="24" rx="4"/><rect x="103" y="63" width="24" height="24" rx="4"/><rect x="82" y="105" width="24" height="24" rx="4"/><rect x="124" y="105" width="24" height="24" rx="4"/></g>
-  <g fill="#dcaea7"><circle cx="73" cy="75" r="5"/><circle cx="115" cy="75" r="5"/><circle cx="94" cy="117" r="5"/><circle cx="136" cy="117" r="5"/></g>
-  <text x="188" y="107" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#5f5748">Decocraft</text>
-  <text x="190" y="145" font-family="'Segoe UI',Arial,sans-serif" font-size="22" fill="#9a7d73" letter-spacing="3">DEPTH FIX</text>
-  <g fill="#9b876f"><circle cx="522" cy="51" r="3"/><circle cx="542" cy="43" r="2"/><circle cx="558" cy="58" r="3"/><path d="M506 171h18v18h-18zm22 0h18v18h-18zm22 0h18v18h-18z"/></g>
-  <g stroke="#aebd8e" stroke-width="3" fill="none" stroke-linecap="round"><path d="M466 174c28-30 48-58 58-92"/><path d="M505 115c-12-12-14-25-7-38"/><path d="M516 101c14-10 28-11 41-4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="323" viewBox="0 0 480 323" role="img" aria-labelledby="title">
+  <title id="title">Stacked pixel blocks with botanical sprigs</title>
+  <rect x=".5" y=".5" width="479" height="322" rx="15" fill="#202C24" stroke="#829B76"/>
+  <rect x="11" y="11" width="458" height="301" rx="9" fill="none" stroke="#485C4C"/>
+  <circle cx="240" cy="151" r="107" fill="#28392D" stroke="#5E7760"/>
+  <path d="m112 221 128-64 128 64-128 64Z" fill="#18251D" opacity=".8"/>
+  <g stroke="#293D32" stroke-width="2" stroke-linejoin="round">
+    <path d="m132 173 54-27 54 27-54 27Z" fill="#DCE8D2"/>
+    <path d="M132 173v49l54 27v-49Z" fill="#829B76"/>
+    <path d="M240 173v49l-54 27v-49Z" fill="#58735B"/>
+    <path d="m240 173 54-27 54 27-54 27Z" fill="#DFC4C2"/>
+    <path d="M240 173v49l54 27v-49Z" fill="#A88E90"/>
+    <path d="M348 173v49l-54 27v-49Z" fill="#806D76"/>
+    <path d="m186 99 54-27 54 27-54 27Z" fill="#B5CDA3"/>
+    <path d="M186 99v49l54 27v-49Z" fill="#829B76"/>
+    <path d="M294 99v49l-54 27v-49Z" fill="#58735B"/>
+  </g>
+  <g fill="#F8F7F0" opacity=".38">
+    <path d="m226 92 14-7 14 7-14 7Zm28 15 14-7 14 7-14 7Zm-96 67 14-7 14 7-14 7Zm134-8 14-7 14 7-14 7Z"/>
+  </g>
+  <g fill="none" stroke="#829B76" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M135 268c-26-14-46-40-58-75m268 75c26-14 46-40 58-75" stroke-width="1.7"/>
+    <path d="M88 218c-15-2-26-10-29-24 13 3 23 10 29 24Zm10 17c-4-16-1-26 7-34 7 11 4 25-7 34Zm18 20c-14-1-25-7-31-18 15-1 25 6 31 18Zm276-37c15-2 26-10 29-24-13 3-23 10-29 24Zm-10 17c4-16 1-26-7-34-7 11-4 25 7 34Zm-18 20c14-1 25-7 31-18-15-1-25 6-31 18Z" fill="#829B76"/>
+  </g>
+  <path d="M108 101v14m-7-7h14m257 2v14m-7-7h14" fill="none" stroke="#DFC4C2" stroke-linecap="round"/>
+  <g fill="#B5CDA3">
+    <circle cx="125" cy="137" r="2"/><circle cx="356" cy="145" r="2"/>
+    <circle cx="151" cy="65" r="2"/><circle cx="330" cy="69" r="2"/>
+  </g>
 </svg>

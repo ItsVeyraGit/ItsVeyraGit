@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="28" viewBox="0 0 165 28">
+  <title>3rd place nationally</title>
+  <rect x=".5" y=".5" width="164" height="27" rx="13.5" fill="#DFC4C2" stroke="#829B76"/>
+  <g fill="none" stroke="#293D32" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="18" cy="12" r="4.5"/>
+    <path d="m15 15.5-2 5 3-1 2 2 1-4m2-2 2 5-3-1-2 2"/>
+  </g>
+  <text x="33" y="18.5" fill="#293D32" font-family="Verdana, sans-serif" font-size="12">3rd place nationally</text>
+</svg>
