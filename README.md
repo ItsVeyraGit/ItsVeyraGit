@@ -25,9 +25,9 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/dream-room"><img src="assets/dream-room.png" alt="Dream Room preview" width="100%"></a><br>
+      <a href="https://github.com/ItsVeyraGit/dream-room"><img src="assets/dream-room.png" alt="Dream Room homepage in English" width="100%"></a><br>
       <strong><a href="https://github.com/ItsVeyraGit/dream-room">Dream Room</a></strong><br>
-      A Persian-language room planner with 2D floor plans and 3D furniture previews.<br>
+      A room planner with 2D floor plans and 3D furniture previews.<br>
       <img src="assets/award-first.svg" alt="1st place nationally in Entrepreneurship" width="165">
     </td>
     <td width="50%" valign="top">
