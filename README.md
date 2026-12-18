@@ -48,9 +48,7 @@ Public projects are part of the story so far.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ItsVeyraGit/decocraft-depth-fix">
-        <div align="center" style="height: 220px; display: flex; align-items: center; justify-content: center; background: #f7f1df; border-radius: 12px;">
-          <strong style="font-size: 28px; color: #5f5748;">Decocraft<br>depth fix</strong>
-        </div>
+        <img src="assets/decocraft-depth-fix.svg" alt="Decocraft Depth Fix preview" width="100%">
       </a>
       <h3><a href="https://github.com/ItsVeyraGit/decocraft-depth-fix">Decocraft Depth Fix</a></h3>
       Unofficial Fabric fix for the Decocraft 4.0.4 HUD depth crash on Minecraft 26.3.

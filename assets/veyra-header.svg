@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Veyra — code, stories, and little worlds">
+  <defs>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f1df"/><stop offset="1" stop-color="#e6edcf"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <rect width="1200" height="260" rx="24" fill="url(#cream)"/>
+  <circle cx="1015" cy="72" r="58" fill="#e8c8b6" opacity=".38" filter="url(#soft)"/>
+  <circle cx="1015" cy="72" r="30" fill="#c8d7a7"/>
+  <circle cx="1025" cy="64" r="23" fill="#f7f1df"/>
+  <g fill="#aebd8e"><circle cx="92" cy="52" r="4"/><circle cx="112" cy="38" r="3"/><circle cx="132" cy="58" r="5"/><circle cx="1089" cy="168" r="4"/><circle cx="1112" cy="148" r="3"/><circle cx="1138" cy="176" r="5"/></g>
+  <g fill="none" stroke="#9b876f" stroke-width="3" stroke-linecap="round">
+    <path d="M72 210c18-44 48-66 76-82"/><path d="M108 162c-8-18-4-34 8-46"/><path d="M125 151c13-15 29-20 46-15"/><path d="M83 190c-16-9-28-8-40 3"/><path d="M1085 212c-12-38-35-59-66-76"/><path d="M1046 168c-14-18-16-35-5-48"/><path d="M1029 155c-15-12-31-14-46-7"/>
+  </g>
+  <g fill="#b9c59a"><ellipse cx="116" cy="116" rx="11" ry="21" transform="rotate(-38 116 116)"/><ellipse cx="171" cy="136" rx="10" ry="18" transform="rotate(48 171 136)"/><ellipse cx="1041" cy="120" rx="10" ry="19" transform="rotate(42 1041 120)"/><ellipse cx="983" cy="136" rx="10" ry="18" transform="rotate(-44 983 136)"/></g>
+  <g fill="#ddaaa8"><rect x="210" y="178" width="8" height="8" rx="2"/><rect x="218" y="178" width="8" height="8" rx="2"/><rect x="214" y="170" width="8" height="8" rx="2"/></g>
+  <g transform="translate(300 66)"><rect x="0" y="0" width="600" height="128" rx="18" fill="#fffaf0" opacity=".82"/><text x="300" y="78" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="64" fill="#5f5748" letter-spacing="7">VEYRA</text><text x="300" y="108" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="15" fill="#9a7d73" letter-spacing="4">CODE • STORIES • LITTLE WORLDS</text></g>
+  <g fill="#9b876f" opacity=".85"><circle cx="770" cy="58" r="3"/><circle cx="790" cy="50" r="2"/><circle cx="809" cy="61" r="3"/><path d="M915 226h16v16h-16zm20 0h16v16h-16zm20 0h16v16h-16z"/><path d="M935 206h16v16h-16zm20 0h16v16h-16z"/></g>
+</svg>
