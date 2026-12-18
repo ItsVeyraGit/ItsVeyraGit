@@ -1,95 +1,76 @@
-<div align="center">
-  <img src="assets/veyra-header.svg" alt="Veyra — code, stories, and little worlds" width="100%">
-</div>
+<h1 align="center">
+  <img src="assets/veyra-header.svg" alt="Veyra (@ItsVeyraGit) · Code, stories, and little worlds" width="1000">
+</h1>
 
-## About me
+<p align="center">
+  Hi, I’m <strong>Veyra</strong>. I’m a developer, storyteller, filmmaker, and digital creator.<br>
+  I like building things you can play with and writing stories you can get a little lost in.
+</p>
 
-Hi, I’m **Veyra** — a developer, storyteller, and digital creator interested in software, AI, games, filmmaking, creative writing, and Minecraft cinematics. I like building small worlds in code and turning ideas into things people can explore, play, or watch.
+<p align="center">
+  <a href="https://www.youtube.com/@ItsVeyraYT"><img src="assets/link-youtube.svg" alt="YouTube" width="96"></a>
+  <a href="https://archiveofourown.org/users/ItsVeyrao3"><img src="assets/link-ao3.svg" alt="AO3" width="73"></a>
+  <a href="https://open.spotify.com/user/31s3owxmnbq7f2454rwfqvej2xee"><img src="assets/link-spotify.svg" alt="Spotify" width="88"></a>
+  <a href="https://github.com/ItsVeyraGit"><img src="assets/link-github.svg" alt="GitHub" width="86"></a>
+  <a href="mailto:Itsveyramail@gmail.com"><img src="assets/link-email.svg" alt="Email Veyra" width="81"></a>
+  <br>
+  <sub>Discord · <code>Itsveyradc</code></sub>
+</p>
 
-## My little corner of the internet
-
-<div align="center">
-
-[![YouTube](https://img.shields.io/badge/YouTube-8fb184?style=for-the-badge&logo=youtube&logoColor=fffaf0)](https://www.youtube.com/@ItsVeyraYT)
-[![GitHub](https://img.shields.io/badge/GitHub-6f6a5d?style=for-the-badge&logo=github&logoColor=fffaf0)](https://github.com/ItsVeyraGit)
-[![Spotify](https://img.shields.io/badge/Spotify-bac69d?style=for-the-badge&logo=spotify&logoColor=5f5748)](https://open.spotify.com/user/31s3owxmnbq7f2454rwfqvej2xee)
-[![Email](https://img.shields.io/badge/Email-dfb0a8?style=for-the-badge&logo=gmail&logoColor=5f5748)](mailto:Itsveyramail@gmail.com)
-
-</div>
-
-## Recently made
-
-Public projects are part of the story so far.
-
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/fondant-bakery">
-        <img src="assets/fondant-bakery.png" alt="Fondant Bakery preview" width="100%">
-      </a>
-      <h3><a href="https://github.com/ItsVeyraGit/fondant-bakery">Fondant Bakery</a></h3>
-      Persian-language bakery storefront and shopping flow.
+      <strong>At the keyboard</strong><br>
+      Software, AI, robotics, and game development.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/cake-craft">
-        <img src="assets/cake-craft.png" alt="Cake Craft preview" width="100%">
-      </a>
-      <h3><a href="https://github.com/ItsVeyraGit/cake-craft">Cake Craft</a></h3>
-      Interactive 3D cake designer with tiers, sprinkles, and strawberries.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/dream-room">
-        <img src="assets/dream-room.png" alt="Dream Room preview" width="100%">
-      </a>
-      <h3><a href="https://github.com/ItsVeyraGit/dream-room">Dream Room</a></h3>
-      Persian-language room planner with 2D floor plans and 3D furniture previews.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/decocraft-depth-fix">
-        <img src="assets/decocraft-depth-fix.svg" alt="Decocraft Depth Fix preview" width="100%">
-      </a>
-      <h3><a href="https://github.com/ItsVeyraGit/decocraft-depth-fix">Decocraft Depth Fix</a></h3>
-      Unofficial Fabric fix for the Decocraft 4.0.4 HUD depth crash on Minecraft 26.3.
+      <strong>In the margins</strong><br>
+      Creative writing, filmmaking, and Minecraft cinematics.
     </td>
   </tr>
 </table>
 
-## Tools I have used in public projects
+<p align="center">
+  <img src="assets/veyra-divider.svg" alt="" width="320">
+</p>
 
-<div align="center">
+## On my workbench
 
-![HTML](https://img.shields.io/badge/HTML-f1d8c5?style=flat-square&logo=html5&logoColor=8a5b4b)
-![CSS](https://img.shields.io/badge/CSS-cbd5ba?style=flat-square&logo=css&logoColor=5f5748)
-![JavaScript](https://img.shields.io/badge/JavaScript-e8dfad?style=flat-square&logo=javascript&logoColor=5f5748)
-![Python](https://img.shields.io/badge/Python-bfcdb0?style=flat-square&logo=python&logoColor=5f5748)
-![Java](https://img.shields.io/badge/Java-dfbfb2?style=flat-square&logo=openjdk&logoColor=5f5748)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/bunni.svg" alt="" width="100%"><br>
+      <strong>Bunni</strong><br>
+      Details to come.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/veyra-archives.svg" alt="" width="100%"><br>
+      <strong>Veyra Archives</strong><br>
+      My local studio for manuscripts, characters, and all the references that go into a fictional world.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <strong><a href="https://github.com/ItsVeyraGit/decocraft-depth-fix">Decocraft Depth Fix</a></strong><br>
+      My unofficial Fabric fix for the Decocraft 4.0.4 HUD depth crash on Minecraft 26.3.
+    </td>
+  </tr>
+</table>
 
-</div>
+<details>
+  <summary>More things I’ve made</summary>
 
-## GitHub activity
+- [Fondant Bakery](https://github.com/ItsVeyraGit/fondant-bakery) is a Persian-language storefront and shopping flow.
+- [Cake Craft](https://github.com/ItsVeyraGit/cake-craft) is a 3D cake designer with tiers, sprinkles, and strawberries.
+- [Dream Room](https://github.com/ItsVeyraGit/dream-room) is a Persian-language room planner with 2D floor plans and 3D furniture previews.
 
-<div align="center">
+</details>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ItsVeyraGit&show_icons=true&hide_title=true&hide_border=true&bg_color=f7f1df&title_color=5f5748&text_color=7a705f&icon_color=9a7d73&ring_color=b9c59a" alt="GitHub statistics for Veyra">
+## Tools I reach for
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsVeyraGit&layout=compact&hide_border=true&bg_color=f7f1df&title_color=5f5748&text_color=7a705f" alt="Top public languages for Veyra">
+`HTML` · `CSS` · `JavaScript` · `Python` · `Java`<br>
+`Node.js` and `SQLite` for Veyra Archives · `Fabric` for Minecraft mods
 
-</div>
-
-[View my full contribution graph](https://github.com/ItsVeyraGit)
-
-## Listening lately
-
-My Spotify profile is here:
-
-[![Spotify](https://img.shields.io/badge/Listen_on_Spotify-bac69d?style=for-the-badge&logo=spotify&logoColor=5f5748)](https://open.spotify.com/user/31s3owxmnbq7f2454rwfqvej2xee)
-
-A live “now playing” widget would require a Spotify developer app plus a public, credential-safe hosting service. This README avoids exposing API credentials and keeps the link reliable instead.
-
----
-
-<div align="center">
-  <img src="assets/veyra-footer.svg" alt="Made of pixels, notes, and small ideas" width="100%">
-</div>
+<p align="center">
+  <img src="assets/veyra-footer.svg" alt="Made of pixels, notes, and small ideas." width="1000">
+</p>

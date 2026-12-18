@@ -1,7 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-label="A small green and pink botanical footer">
-  <rect width="1200" height="100" rx="18" fill="#f7f1df"/>
-  <g fill="none" stroke="#9b876f" stroke-width="2" stroke-linecap="round"><path d="M0 74c48-28 82-28 126 0"/><path d="M1074 76c48-28 82-28 126 0"/></g>
-  <g fill="#b9c59a"><ellipse cx="62" cy="55" rx="9" ry="16" transform="rotate(-38 62 55)"/><ellipse cx="112" cy="65" rx="8" ry="14" transform="rotate(42 112 65)"/><ellipse cx="1088" cy="58" rx="8" ry="15" transform="rotate(38 1088 58)"/><ellipse cx="1138" cy="68" rx="9" ry="15" transform="rotate(-42 1138 68)"/></g>
-  <text x="600" y="58" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#9a7d73" letter-spacing="3">MADE OF PIXELS, NOTES, AND SMALL IDEAS</text>
-  <g fill="#ddaaa8"><circle cx="485" cy="51" r="3"/><circle cx="715" cy="51" r="3"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-labelledby="title">
+  <title id="title">Made of pixels, notes, and small ideas.</title>
+  <rect x=".5" y=".5" width="999" height="115" rx="18" fill="#141A17" stroke="#687F6C"/>
+  <g fill="none" stroke="#829B76" stroke-linecap="round">
+    <path d="M66 58h228m412 0h228m-640 0c13 0 23-5 30-14m382 14c-13 0-23-5-30-14"/>
+    <path d="M305 56c-5-9-11-12-18-11 2 7 9 11 18 11Zm12-5c0-7 4-11 11-13-1 7-5 11-11 13Zm378 5c5-9 11-12 18-11-2 7-9 11-18 11Zm-12-5c0-7-4-11-11-13 1 7 5 11 11 13Z" fill="#B5CDA3"/>
+  </g>
+  <g transform="translate(500 42)">
+    <path d="M-10-2c-7-27 4-28 8-3m5 0c4-25 15-23 8 3m-1 0c11 4 13 11 9 16-6 7-31 7-37 0-4-5-2-12 8-16 7-4 13-4 20 0Z" fill="#DCE8D2"/>
+    <circle cx="-7" cy="8" r="1.4" fill="#141A17"/><circle cx="7" cy="8" r="1.4" fill="#141A17"/>
+    <path d="m-2 11 2 2 2-2" fill="none" stroke="#141A17" stroke-linecap="round"/>
+    <circle cx="-12" cy="12" r="2.2" fill="#DFC4C2"/><circle cx="12" cy="12" r="2.2" fill="#DFC4C2"/>
+  </g>
+  <text x="500" y="91" text-anchor="middle" fill="#F8F7F0" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic">Made of pixels, notes, and small ideas.</text>
 </svg>
