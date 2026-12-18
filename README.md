@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@ItsVeyraYT"><img src="assets/social/youtube.png" alt="YouTube" width="102"></a>
-  <a href="https://archiveofourown.org/users/ItsVeyrao3"><img src="assets/social/ao3.png" alt="Archive of Our Own (AO3)" width="74"></a>
-  <a href="https://open.spotify.com/user/31s3owxmnbq7f2454rwfqvej2xee"><img src="assets/social/spotify.png" alt="Spotify" width="96"></a>
-  <a href="https://discord.com/users/926247998663581787"><img src="assets/social/discord.png" alt="Discord" width="94"></a>
-  <a href="https://github.com/ItsVeyraGit"><img src="assets/social/github.png" alt="GitHub" width="90"></a>
-  <a href="mailto:Itsveyramail@gmail.com"><img src="assets/social/email.png" alt="Email Veyra" width="80"></a>
+  <a href="https://www.youtube.com/@ItsVeyraYT"><img src="assets/social/youtube.png" alt="YouTube" width="120" height="30"></a>&nbsp;
+  <a href="https://archiveofourown.org/users/ItsVeyrao3"><img src="assets/social/ao3.png" alt="Archive of Our Own (AO3)" width="86" height="30"></a>&nbsp;
+  <a href="https://open.spotify.com/user/31s3owxmnbq7f2454rwfqvej2xee"><img src="assets/social/spotify.png" alt="Spotify" width="113" height="30"></a>&nbsp;
+  <a href="https://discord.com/users/926247998663581787"><img src="assets/social/discord.png" alt="Discord" width="111" height="30"></a>&nbsp;
+  <a href="https://github.com/ItsVeyraGit"><img src="assets/social/github.png" alt="GitHub" width="106" height="30"></a>&nbsp;
+  <a href="mailto:Itsveyramail@gmail.com"><img src="assets/social/email.png" alt="Email Veyra" width="94" height="30"></a>
 </p>
 
 <p align="center">
@@ -21,13 +21,17 @@
 </p>
 
 <p align="center">
-  <a href="assets/pixel-art/about-me.webp"><img src="assets/pixel-art/about-me.webp" alt="About Me. CS student, writer (sometimes), filmmaker, game and web developer, and a person with too many ideas." width="350"></a>
-  <a href="assets/pixel-art/little-things-i-love.webp"><img src="assets/pixel-art/little-things-i-love.webp" alt="Little Things I Love. Iron Man 2, Minecraft, Laufey, bunnies, and rain." width="350"></a>
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/pixel-art/profile-cards-stacked.webp">
+    <img src="assets/pixel-art/profile-cards.webp" width="100%" alt="About Me: CS student, writer (sometimes), filmmaker, game and web developer, and a person with too many ideas. Little Things I Love: Iron Man 2, Minecraft, Laufey, bunnies, and rain.">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="assets/pixel-art/my-little-toolbox.webp"><img src="assets/pixel-art/my-little-toolbox.webp" alt="My Little Toolbox. HTML, CSS, JavaScript, PHP, C#, Python, MySQL, SQLite, React, VS Code, Git, GitHub, Canva, and CapCut." width="350"></a>
-  <a href="assets/pixel-art/side-quests-completed.png"><img src="assets/pixel-art/side-quests-completed.png" alt="Side Quests Completed. Dream Room placed first nationally in Entrepreneurship. Cake Craft placed third nationally in Entrepreneurship." width="350"></a><br>
+  <picture>
+    <source media="(max-width: 767px)" srcset="assets/pixel-art/toolbox-and-quests-stacked.webp">
+    <img src="assets/pixel-art/toolbox-and-quests.webp" width="100%" alt="My Little Toolbox: HTML, CSS, JavaScript, PHP, C#, Python, MySQL, SQLite, React, VS Code, Git, GitHub, Canva, and CapCut. Side Quests Completed: Dream Room placed first nationally in Entrepreneurship. Cake Craft placed third nationally in Entrepreneurship.">
+  </picture><br>
   <sub>Java · Node.js and SQLite for Veyra Archives · Fabric for Minecraft mods</sub>
 </p>
 
@@ -35,43 +39,37 @@
   <img src="assets/pixel-art/workbench-divider.png" alt="" width="336">
 </p>
 
-### On my workbench ♡
+<h3 align="center">My Little Creations ♡</h3>
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/dream-room"><img src="assets/workbench/dream-room.webp" alt="Dream Room's English homepage with a warm bedroom and the heading A room that feels like you" width="100%"></a><br>
-      <strong><a href="https://github.com/ItsVeyraGit/dream-room">Dream Room</a></strong><br>
-      A room planner with 2D floor plans and 3D furniture previews.<br>
-      <img src="assets/award-first.svg" alt="1st place nationally in Entrepreneurship" width="150">
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ItsVeyraGit/dream-room"><img src="assets/creations/dream-room.png" alt="Dream Room, a moonlit bedroom with a sleeping bunny. First place nationally in Entrepreneurship." width="100%"></a><br>
+      An interactive room planner with 2D floor plans and 3D furniture visualization.
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/cake-craft"><img src="assets/workbench/cake-craft.webp" alt="Cake Craft designer showing a pink tiered cake beside its customization controls" width="100%"></a><br>
-      <strong><a href="https://github.com/ItsVeyraGit/cake-craft">Cake Craft</a></strong><br>
-      A 3D cake designer with tiers, sprinkles, and strawberries.<br>
-      <img src="assets/award-third.svg" alt="3rd place nationally in Entrepreneurship" width="150">
-    </td>
-    <td width="34%" valign="top">
-      <img src="assets/workbench/bunni.png" alt="A cream pixel-art bunny inside a pink medallion" width="100%"><br>
-      <strong>Bunni</strong><br>
-      Details to come.
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ItsVeyraGit/cake-craft"><img src="assets/creations/cake-craft.png" alt="Cake Craft, a strawberry cake with a piping bag and teacup. Third place nationally in Entrepreneurship." width="100%"></a><br>
+      An interactive 3D cake designer with customizable decorations.
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <img src="assets/workbench/veyra-archives.png" alt="An open pixel-art book with a dusty-pink bookmark" width="100%"><br>
-      <strong>Veyra Archives</strong><br>
-      My local studio for manuscripts, characters, and all the references that go into a fictional world.
+    <td width="50%" align="center" valign="top">
+      <img src="assets/creations/bunni.png" alt="Bunni, a rabbit at a laptop beside illustrated storefronts and servers." width="100%"><br>
+      A multi-tenant SaaS platform for creating and managing online stores.
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/fondant-bakery"><img src="assets/workbench/fondant-bakery.webp" alt="Fondant Bakery's Persian storefront with a strawberry cake against a dark background" width="100%"></a><br>
-      <strong><a href="https://github.com/ItsVeyraGit/fondant-bakery">Fondant Bakery</a></strong><br>
-      A Persian-language storefront and shopping flow.
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ItsVeyraGit/fondant-bakery"><img src="assets/creations/fondant-bakery.png" alt="Fondant Bakery, a woodland bakery with a pink striped awning and cakes in the window." width="100%"></a><br>
+      A Persian-language online bakery storefront and shopping experience.
     </td>
-    <td width="34%" valign="top">
-      <a href="https://github.com/ItsVeyraGit/decocraft-depth-fix"><img src="assets/workbench/decocraft-depth-fix.png" alt="Three stacked pixel-art blocks in warm cream, sage, and dusty pink" width="100%"></a><br>
-      <strong><a href="https://github.com/ItsVeyraGit/decocraft-depth-fix">Decocraft Depth Fix</a></strong><br>
-      My unofficial Fabric fix for the Decocraft 4.0.4 HUD depth crash on Minecraft 26.3.
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/creations/farlands.png" alt="Farlands, a cloaked adventurer and a rabbit looking out over ruins and floating islands." width="100%"><br>
+      A 2D RPG game developed using C#.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/creations/veyra-archives.png" alt="Veyra Archives, an open manuscript, books, and a quill in a lantern-lit study." width="100%"><br>
+      My personal creative studio for organizing stories, characters, manuscripts, and fictional worlds.
     </td>
   </tr>
 </table>
