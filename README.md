@@ -11,6 +11,7 @@
   <a href="https://www.youtube.com/@ItsVeyraYT"><img src="assets/link-youtube.svg" alt="YouTube" width="96"></a>
   <a href="https://archiveofourown.org/users/ItsVeyrao3"><img src="assets/link-ao3.svg" alt="AO3" width="73"></a>
   <a href="https://open.spotify.com/user/31s3owxmnbq7f2454rwfqvej2xee"><img src="assets/link-spotify.svg" alt="Spotify" width="88"></a>
+  <img src="assets/link-discord.svg" alt="Discord" width="93">
   <a href="https://github.com/ItsVeyraGit"><img src="assets/link-github.svg" alt="GitHub" width="86"></a>
   <a href="mailto:Itsveyramail@gmail.com"><img src="assets/link-email.svg" alt="Email Veyra" width="81"></a>
   <br>
