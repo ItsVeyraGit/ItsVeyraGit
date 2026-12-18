@@ -41,13 +41,13 @@
       <a href="https://github.com/ItsVeyraGit/dream-room"><img src="assets/dream-room.png" alt="Dream Room preview" width="100%"></a><br>
       <strong><a href="https://github.com/ItsVeyraGit/dream-room">Dream Room</a></strong><br>
       A Persian-language room planner with 2D floor plans and 3D furniture previews.<br>
-      <img src="assets/award-first.svg" alt="1st place nationally" width="165"> <sub lang="fa" dir="rtl">کارافرینی</sub>
+      <img src="assets/award-first.svg" alt="1st place nationally" width="165"> <sub>Entrepreneurship</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ItsVeyraGit/cake-craft"><img src="assets/cake-craft.png" alt="Cake Craft preview" width="100%"></a><br>
       <strong><a href="https://github.com/ItsVeyraGit/cake-craft">Cake Craft</a></strong><br>
       A 3D cake designer with tiers, sprinkles, and strawberries.<br>
-      <img src="assets/award-third.svg" alt="3rd place nationally" width="165"> <sub lang="fa" dir="rtl">کارافرینی</sub>
+      <img src="assets/award-third.svg" alt="3rd place nationally" width="165"> <sub>Entrepreneurship</sub>
     </td>
   </tr>
   <tr>
