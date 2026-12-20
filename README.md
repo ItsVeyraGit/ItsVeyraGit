@@ -31,8 +31,7 @@
   <picture>
     <source media="(max-width: 767px)" srcset="assets/pixel-art/toolbox-and-quests-stacked.webp">
     <img src="assets/pixel-art/toolbox-and-quests.webp" width="100%" alt="My Little Toolbox: HTML, CSS, JavaScript, PHP, C#, Python, MySQL, SQLite, React, VS Code, Git, GitHub, Canva, and CapCut. Side Quests Completed: Dream Room placed first nationally in Entrepreneurship. Cake Craft placed third nationally in Entrepreneurship.">
-  </picture><br>
-  <sub>Java · Node.js and SQLite for Veyra Archives · Fabric for Minecraft mods</sub>
+  </picture>
 </p>
 
 <p align="center">
