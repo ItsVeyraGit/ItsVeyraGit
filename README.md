@@ -64,7 +64,7 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/creations/farlands.png" alt="Farlands, a cloaked adventurer and a rabbit looking out over ruins and floating islands." width="100%"><br>
+      <a href="https://itsveyragit.github.io/farlands-play/"><img src="assets/creations/farlands.png" alt="Farlands, a cloaked adventurer and a rabbit looking out over ruins and floating islands." width="100%"></a><br>
       A 2D RPG game developed using C#.
     </td>
     <td width="50%" align="center" valign="top">
