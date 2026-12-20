@@ -68,7 +68,7 @@
       A 2D RPG game developed using C#.
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/creations/veyra-archives.png" alt="Veyra Archives, an open manuscript, books, and a quill in a lantern-lit study." width="100%"><br>
+      <a href="https://itsveyragit.github.io/veyra-archives/"><img src="assets/creations/veyra-archives.png" alt="Veyra Archives, an open manuscript, books, and a quill in a lantern-lit study." width="100%"></a><br>
       My personal creative studio for organizing stories, characters, manuscripts, and fictional worlds.
     </td>
   </tr>
