@@ -64,11 +64,11 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://itsveyragit.github.io/farlands-play/"><img src="assets/creations/farlands.png" alt="Farlands, a cloaked adventurer and a rabbit looking out over ruins and floating islands." width="100%"></a><br>
+      <a href="https://github.com/ItsVeyraGit/farlands-play"><img src="assets/creations/farlands.png" alt="Farlands, a cloaked adventurer and a rabbit looking out over ruins and floating islands." width="100%"></a><br>
       A 2D RPG game developed using C#.
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://itsveyragit.github.io/veyra-archives/"><img src="assets/creations/veyra-archives.png" alt="Veyra Archives, an open manuscript, books, and a quill in a lantern-lit study." width="100%"></a><br>
+      <a href="https://github.com/ItsVeyraGit/veyra-archives"><img src="assets/creations/veyra-archives.png" alt="Veyra Archives, an open manuscript, books, and a quill in a lantern-lit study." width="100%"></a><br>
       My personal creative studio for organizing stories, characters, manuscripts, and fictional worlds.
     </td>
   </tr>
